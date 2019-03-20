@@ -1,10 +1,10 @@
 01：# 
 #### clone 位址：https://github.com/mdecourse/cmstest.git
-  (cmd視窗執行)Y:/cd project/cd cmstest/python wsgi.py 進入將 cmstest clone 的檔案位址
-  https://localhost：9443 進入測試網站
-  進行改版( save → generate_page )
-    Q：同步推送的位址會在哪裡？
-    Q：怎麼曉得更新的位址在哪？
+#### (cmd視窗執行)Y:/cd project/cd cmstest/python wsgi.py 進入將 cmstest clone 的檔案位址
+#### https://localhost：9443 進入測試網站
+#### 進行改版( save → generate_page )
+##### Q：同步推送的位址會在哪裡？
+##### Q：怎麼曉得更新的位址在哪？
 02：# 
   .config (由 SciTE 開啟後內容)
   [user]
