@@ -12,7 +12,7 @@
 ### 	email = scrum3@mde.tw
 ###   [http]
 ### 	proxy = http://140.130.17.42:3128
-###     Q：user 所示的 name 和 email 位址代表是什麼意思？
+* Q：user 所示的 name 和 email 位址代表是什麼意思？
 03：# 
 1. (cmd視窗執行)Y:/cd project/cd cmstest/kungit
 2. Google chrome 彈出視窗出現 error 訊息：
