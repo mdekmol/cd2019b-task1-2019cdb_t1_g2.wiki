@@ -20,5 +20,6 @@
 1. (cmd視窗執行)Y:/cd project/cd cmstest/kungit
 2. Google chrome 彈出視窗出現 error 訊息：
      fatal: unable to access 'https://github.com/mdecourse/cmstest/': Received HTTP code 403 from proxy after CONNECT
+
 * 進入Google chrome ungit 彈出視窗，Erroe 警告內文仍可檢視先前版本編輯，發現先前版本新增者為 Scrum，並且編輯紀錄為 5 days ago(且為上週課堂操作示範改版內容)。
 * Q：言下之意我判斷之前在此所更新的該 cmstest 和示範教材為同一個版本序列，遂若我端逕自更新成立會覆蓋教材，且連同 https://github.com/mdecourse/cmstest.git 位址也將被覆蓋？
