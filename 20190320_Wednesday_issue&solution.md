@@ -5,6 +5,7 @@
 4. 進行改版( save → generate_page )
 * Q：同步推送的位址會在哪裡？
 * Q：怎麼曉得更新的位址在哪？
+
 02：# 
 ###.config (由 SciTE 開啟後內容)
 ###   [user]
@@ -13,6 +14,7 @@
 ###   [http]
 ### 	proxy = http://140.130.17.42:3128
 * Q：user 所示的 name 和 email 位址代表是什麼意思？
+
 03：# 
 1. (cmd視窗執行)Y:/cd project/cd cmstest/kungit
 2. Google chrome 彈出視窗出現 error 訊息：
