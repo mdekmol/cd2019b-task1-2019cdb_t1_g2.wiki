@@ -7,6 +7,7 @@
 * Q：怎麼曉得更新的位址在哪？
 
 02：# 
+
 ###.config (由 SciTE 開啟後內容)
 ###   [user]
 ### 	name = scrum-3
