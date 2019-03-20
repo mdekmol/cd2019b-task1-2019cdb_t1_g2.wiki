@@ -8,7 +8,7 @@
 
 02：# 
 
-###.config (由 SciTE 開啟後內容)
+### .config (由 SciTE 開啟後內容)
 ###   [user]
 ### 	name = scrum-3
 ### 	email = scrum3@mde.tw
