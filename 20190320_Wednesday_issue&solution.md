@@ -1,5 +1,5 @@
 01：# 
-  clone 位址：https://github.com/mdecourse/cmstest.git
+  ## clone 位址：https://github.com/mdecourse/cmstest.git
   (cmd視窗執行)Y:/cd project/cd cmstest/python wsgi.py 進入將 cmstest clone 的檔案位址
   https://localhost：9443 進入測試網站
   進行改版( save → generate_page )
