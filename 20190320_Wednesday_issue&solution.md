@@ -25,7 +25,7 @@
 * Q：言下之意我判斷之前在此所更新的該 cmstest 和示範教材為同一個版本序列，遂若我端逕自更新成立會覆蓋教材，且連同 https://github.com/mdecourse/cmstest.git 位址也將被覆蓋？
 
 04：# 
-* clone 小組倉儲時同樣遇到童狀況三(上述)
+* clone 小組倉儲時同樣遇到同狀況三(上述)
 * Y:\project>git clone https://github.com/mdekmol/cd2019b-task1-2019cdb_t1_g2.wiki.git
 * Cloning into 'cd2019b-task1-2019cdb_t1_g2.wiki'...
 fatal: unable to access 'https://github.com/mdekmol/cd2019b-task1-2019cdb_t1_g2.wiki.git/': Received HTTP code 403 from proxy after CONNECT
