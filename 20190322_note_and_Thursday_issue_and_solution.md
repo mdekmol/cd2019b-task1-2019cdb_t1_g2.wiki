@@ -7,4 +7,4 @@
 * git config --global user.name "40423217"
 * git config --global user.email "40423217@gm.nfu.edu.tw"
 # 02：
-* 不確定在Y:/cd project/cd cmstest/kungit 狀況下更新是否受 .config 中的 [proxy] 140.130.17.42:3128 影響，遂才出現
+* 不確定在Y:/cd project/cd cmstest/kungit 狀況下更新是否受 .config 中的 [proxy] 140.130.17.42:3128 影響，遂才出現 Received HTTP code 403 from proxy after CONNECT 錯誤警示
