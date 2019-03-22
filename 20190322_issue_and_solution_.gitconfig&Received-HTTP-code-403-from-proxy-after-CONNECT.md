@@ -1,4 +1,3 @@
-# FreeCAD get involved：https://github.com/FreeCAD/FreeCAD/
 # 01：
 1.  移除原先由 home_cadlab 資料夾另存的 .config (目的為發揮ungit路徑作用)。主要目的是不再以 Scrum -3 以及 Scrum -3@mde.tw 身分進行發送
 * git config --unset --global user.name
@@ -23,3 +22,5 @@
 *   proxy = http://140.130.17.42:3128  →為指定連線 proxy，使用者若未在執行裝置上指定(該) proxy，系統會自行抓取該裝置之連線位址
 ## Received HTTP code 403 from proxy after CONNECT
 * 為"沒有執行權限"該狀況因為 cmstest 是由 mdeocurse 進行 clone，所對應的倉儲並未擁有編輯權限，遂在過去的編輯仍可以在"近端" ungit 進行檢視，但無法推送至遠端 github
+
+* FreeCAD get involved：https://github.com/FreeCAD/FreeCAD/
