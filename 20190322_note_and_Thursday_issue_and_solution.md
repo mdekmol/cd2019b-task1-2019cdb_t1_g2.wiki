@@ -15,4 +15,11 @@
 * git config --unset --global user.name "40423217"
 * git config --global user.name "Scrum -00"
 *  修改名稱後行編輯並重下 kungit 指令，後 google chrome 彈出視窗輸入對應編輯 commit 名稱推送成功，所示編輯者身分為"Scrum -00"，遂 .gitconfig 所對應之路徑問題，實為推送 ungit 所需之對應身分確認。
-*  遂20190320
+## .gitconfig 內容註記
+* [user]
+*   name = scrum-3  →予以使用者判讀，位有系統功能
+*   email = scrum3@mde.tw  →予以身分確認，使用者須改為自己對應此系統的 gmail
+* [http]
+*   proxy = http://140.130.17.42:3128  →為指定連線 proxy，使用者若未在執行裝置上指定(該) proxy，系統會自行抓取該裝置之連線位址
+## Received HTTP code 403 from proxy after CONNECT
+* 為"沒有執行權限"該狀況因為 cmstest 是由 mdeocurse 進行 clone，所對應的倉儲並未擁有編輯權限，遂在過去的編輯仍可以在"近端" ungit 進行檢視，但無法推送至遠端 github
