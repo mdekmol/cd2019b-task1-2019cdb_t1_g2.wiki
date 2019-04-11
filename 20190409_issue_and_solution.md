@@ -3,7 +3,7 @@
 .config 內容所描述的 user1 and user2 是謂為同一使用者可以利用 user1 and user2 兩身分，分別進行不同對應帳號，行同一或不同倉儲進行編輯、推送等動作；也因此可以在 .config 內文追加 user3 user4 等身分，行上述作業模式。
 ### * 遂根據上述：20190329推送問題：
 可能為 .config 內文 user1 並未修正為小組對應學號 40423217 ，遂無法執行 ssh 在小組推送時的身分驗證。
-### * 持續嘗試推送在 ungit 視窗出現錯誤：
+### * 持續嘗試推送，在 ungit 視窗出現錯誤：
 - connect --- simple relaying command via proxy.
 - Version 1.105
 - usage: Y:\PortableGit\mingw64\bin\connect.exe [-dnhst45] [-p local-port] 
