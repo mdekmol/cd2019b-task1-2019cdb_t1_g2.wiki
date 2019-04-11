@@ -3,6 +3,31 @@
 .config 內容所描述的 user1 and user2 是謂為同一使用者可以利用 user1 and user2 兩身分，分別進行不同對應帳號，行同一或不同倉儲進行編輯、推送等動作；也因此可以在 .config 內文追加 user3 user4 等身分，行上述作業模式。
 ### * 遂根據上述：20190329推送問題：
 可能為 .config 內文 user1 並未修正為小組對應學號 40423217 ，遂無法執行 ssh 在小組推送時的身分驗證。
+- ProxyCommand y:/PortableGit/mingw64/bin/connect.exe 
+- -H 140.130.17.32:3128
+-  
+- for 40423217
+- url = git@github.com_40423217:mdekmol/cd2019b-task1-2019cdb_t1_g2.git
+- Host github.com_40423217
+-     User git
+-     Port 22
+-     Hostname github.com
+-  
+-     IdentityFile "y:\home\.ssh\id_rsa_40423217"
+-  
+-     TCPKeepAlive yes
+-     IdentitiesOnly yes
+-      
+- for user2
+- url = git@github.com_user2:user2/user2.com.git
+- Host github.com_user2
+-     Port 22
+-     Hostname github.com
+-  
+-     IdentityFile "y:\home\.ssh\id_rsa_user2"
+-  
+-     TCPKeepAlive yes
+-     IdentitiesOnly yes
 ### * 持續嘗試推送，在 ungit 視窗出現錯誤：
 - connect --- simple relaying command via proxy.
 - Version 1.105
