@@ -1,5 +1,5 @@
 ### *V-rep BubbleRob Tutorial 操作重新嘗試
-
+* V-rep RubbleRob Tutorial 操作過程仍然在"Don't show as inside model selection"的設定找不到方法執行及所對應的呈現。不確定該動作及其相關的作業流程，是否和感測器接收影像或訊號後，對應整體運動狀態改變有關連。
 ### *Onshape 是否可以執行版本合併？
 * 啟動分支後就目前操作認知，僅在對應的支線版本進行開發延伸，無法在其後各部件編輯完成後行合併。
 
