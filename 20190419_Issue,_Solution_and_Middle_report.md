@@ -5,6 +5,7 @@
 * Ungit 在版本修正推送時，如果由多人共同對一文件編輯時進行 git pull 版本合併會出現 conflicts
 * 進行 git push 時若多組人員同時進行不定時且密集的推送，必須不斷的執行 git pull 進行版本合併，而同時又會不斷有新版本在該序列上做堆疊，推送時需要插空檔。上述裝況是以在獨立的頁面進行編輯，遂沒有灶常聞黨或圖檔在編輯時的衝突。
 * Onshape 無法進行如同 ungit or github 的 git pull 動作進行版本合併。進能在該分之下進行延伸的編輯。
+* Onshape 雖然可以在版本樹中檢視編輯歷程，但是無法了解是對協同中的哪個成員或對應的帳號進行的編輯。
 * V-rep RubbleRob Tutorial 操作過程仍然在"Don't show as inside model selection"的設定找不到方法執行及所對應的呈現。
 ### ***半學期的操作心得**
 * 在為期近一年的操作從上學期在 Onshape、CMSifly 到 V-rep 等，行操作紀錄編輯練習更新歷程的過程中，實而上很挫折。
